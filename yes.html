@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YAY!</title>
+  <style>
+    :root { --bg1:#a1ffce; --bg2:#faffd1; }
+    body{
+      margin:0; height:100vh; display:flex; align-items:center; justify-content:center;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top, var(--bg1), var(--bg2));
+    }
+    .card{
+      background: rgba(255,255,255,0.75);
+      border: 1px solid rgba(255,255,255,0.6);
+      backdrop-filter: blur(10px);
+      border-radius: 24px;
+      padding: 26px 20px;
+      width: min(560px, 92vw);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+      text-align:center;
+    }
+    h1{ margin: 0 0 10px; font-size: clamp(28px, 4vw, 40px); }
+    p{ margin: 0 0 16px; font-size: clamp(14px, 2.2vw, 18px); opacity: 0.9; }
+    img{
+      width: min(420px, 90%);
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+    }
+    .small{ margin-top: 14px; font-size: 13px; opacity: 0.75; }
+    a{ color: #333; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>YAAAY! 🎉💖</h1>
+    <p>Best answer ever, Lottie 😄</p>
+
+    <!-- Replace this GIF with any you want -->
+    <img
+      src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif"
+      alt="Celebration gif"
+      loading="lazy"
+    />
+
+    <div class="small">
+      <a href="./">Back</a>
+    </div>
+  </div>
+</body>
+</html>
